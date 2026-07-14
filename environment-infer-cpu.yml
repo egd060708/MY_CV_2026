@@ -1,0 +1,23 @@
+name: cv-infer-cpu
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - tk
+  - pip:
+      # CPU-only PyTorch wheels keep this inference/GUI environment smaller.
+      - --extra-index-url https://download.pytorch.org/whl/cpu
+      - torch==2.2.2+cpu
+      - torchvision==0.17.2+cpu
+
+      # Shared GUI / inference runtime for ex_1, ex_2_4, and ex_3.
+      - numpy==1.26.4
+      - scipy
+      - scikit-image
+      - pillow>=10.0.0
+      - pyyaml
+      - opencv-python>=4.9.0
+      - ultralytics>=8.3.0
+      - lap>=0.5.12

@@ -1,0 +1,9 @@
+[submodule "ex_2_4"]
+	path = ex_2_4
+	url = https://github.com/egd060708/traffic_vision.git
+[submodule "ex_3"]
+	path = ex_3
+	url = https://github.com/egd060708/hand_write_number_distinction.git
+[submodule "ex_1"]
+	path = ex_1
+	url = https://github.com/egd060708/finger_distinction.git

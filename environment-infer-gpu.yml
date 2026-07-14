@@ -1,0 +1,23 @@
+name: cv-infer-gpu
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - tk
+  - pip:
+      # CUDA 12.6 PyTorch wheels, matching ex_2_4's GPU environment.
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      - torch==2.12.1+cu126
+      - torchvision==0.27.1+cu126
+
+      # Shared GUI / inference runtime for ex_1, ex_2_4, and ex_3.
+      - numpy==1.26.4
+      - scipy
+      - scikit-image
+      - pillow>=10.0.0
+      - pyyaml
+      - opencv-python>=4.9.0
+      - ultralytics>=8.3.0
+      - lap>=0.5.12
